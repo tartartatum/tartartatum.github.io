@@ -2,54 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CmdGlas - Tablet check</title>
-<meta name="description" content="Checks why the CmdGlas tablet does not load, save or update in this browser.">
-<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S.C. Wingman</title>
+<meta name="description" content="CmdGlas is now S.C. Wingman: free, IN TESTING.">
 <style>
-@font-face{font-family:Oxanium;src:url(/social-tutorial/Oxanium.ttf)}
-:root{--ink:#c4e7ef;--dim:#7fa3ad;--plate:#101e2b;--line:#2a4a60;--accent:#5ce7eb;--pass:#1db954;--fail:#e5383b;--info:#9db3bc;--bg:#071115}
-*{box-sizing:border-box}
-html,body{background:var(--bg)}
-body{margin:0;color:var(--ink);font:15px/1.45 Oxanium,"Segoe UI",system-ui,sans-serif}
-main{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
-h1{margin:0 0 4px;font-size:22px;letter-spacing:.14em;color:var(--accent);font-weight:600}
-p{margin:0 0 12px;color:var(--dim)}
-.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
-button,a.btn{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:8px;background:#0b1a26;color:var(--ink);font:inherit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
-button.primary{border-color:var(--accent);background:#0f3a46;font-weight:600}
-button:disabled{opacity:.45;cursor:default}
-#state{color:var(--accent);flex-basis:100%}
-table{width:100%;border-collapse:collapse;margin:6px 0 18px}
-th{text-align:left;font-weight:400;font-size:12px;letter-spacing:.1em;color:var(--dim);border-bottom:1px solid var(--line);padding:6px 8px}
-td{vertical-align:top;padding:8px;border-bottom:1px solid #16293a;overflow-wrap:anywhere}
-td:first-child{width:60px;font-weight:600}
-.r-pass{color:var(--pass)}.r-fail{color:var(--fail)}.r-info{color:var(--info)}
-.note{font-size:13px}
-@media (max-width:700px){
-  thead{display:none}
-  table,tbody,tr,td{display:block;width:100%}
-  tr{border-bottom:1px solid var(--line);padding:6px 0}
-  td{border:0;padding:2px 4px}
-  td:first-child{width:auto}
-  td:nth-child(2){font-weight:600}
-  td:nth-child(4):not(:empty):before{content:"WHAT TO DO: ";color:var(--dim)}
-}
+:root{color-scheme:dark}
+html,body{margin:0;min-height:100%;background:#05080d;color:#e6f1fb;font:17px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:620px;margin:0 auto;padding:18vh 20px 40px;text-align:center}
+h1{margin:0 0 14px;font-size:34px;letter-spacing:.06em;color:#ffffff}
+p{margin:0 0 14px;color:#a9bdcc}
+.tag{display:inline-block;margin:0 0 22px;padding:4px 14px;border:1px solid #ffb020;border-radius:999px;color:#ffb020;font-size:13px;letter-spacing:.12em}
+a.go{display:inline-block;margin-top:10px;padding:12px 26px;border-radius:999px;background:#1f8fff;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 0 18px rgba(31,143,255,.45)}
+a.go:hover{background:#3aa0ff}
+footer{max-width:620px;margin:0 auto;padding:30px 20px;text-align:center;color:#5f7488;font-size:12px}
 </style>
 </head>
 <body>
 <main>
-  <h1>TABLET CHECK</h1>
-  <p>Checks why the CmdGlas tablet does not load, save, sign in or update in this browser. It reads only; your saved tablet data is not changed.</p>
-  <div class="row">
-    <button id="run" class="primary" type="button">RUN CHECKS</button>
-    <button id="copy" type="button" disabled>COPY REPORT</button>
-    <a class="btn" href="https://discord.gg/Rbff72pKxS" target="_blank" rel="noopener">S.C. WINGMAN ON DISCORD</a>
-    <span id="state" role="status" aria-live="polite"></span>
-  </div>
-  <table><thead><tr><th>RESULT</th><th>PART</th><th>WHAT WAS FOUND</th><th>WHAT TO DO</th></tr></thead><tbody id="list"></tbody></table>
-  <p class="note">Send the copied report with any message to CmdGlas support. It holds no password, no sign-in token and none of your saved tablet data.</p>
+  <h1>S.C. WINGMAN</h1>
+  <span class="tag">IN TESTING</span>
+  <p>CmdGlas is now S.C. Wingman. It is free.</p>
+  <p><a class="go" href="https://discord.gg/Rbff72pKxS" target="_blank" rel="noopener">S.C. Wingman on Discord</a></p>
 </main>
-<script src="check.js"></script>
+<footer>Unofficial fan-made tool. Not affiliated with or endorsed by Cloud Imperium Games. Star Citizen&reg;, Roberts Space Industries&reg; and Cloud Imperium&reg; are registered trademarks of Cloud Imperium Rights LLC.</footer>
 </body>
 </html>
