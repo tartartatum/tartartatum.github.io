@@ -1276,7 +1276,7 @@ document.addEventListener('click',async function(e){
       }).catch(function(){
         /* 2026-11-14 Thomas "1 Remove it": no server light, unlock line, server button or .bat steps when no control server answers (cmdglas.com) */
         return;
-        document.getElementById('cover-srv-txt').innerHTML='<a href="https://github.com/tartartatum/tartartatum.github.io/releases/latest" target="_blank" rel="noopener" style="color:#8fe9ff;text-decoration:underline;text-underline-offset:2px">CONTROL SERVER</a> OFFLINE'; 
+        document.getElementById('cover-srv-txt').innerHTML='CONTROL SERVER OFFLINE'; 
         var g=document.getElementById('cover-srv-get'); if(g) g.style.display='inline-block';
         var n=document.getElementById('cover-srv-note'); if(n) n.style.display='block'; 
       });
@@ -6982,7 +6982,7 @@ function __syncNav(tid){
 }
  
 window.CMDGLAS_VERSION='2.0';
-window.CMDGLAS_BUILD = 812;
+window.CMDGLAS_BUILD = 813;
 window.CMDGLAS_CHANNEL='LIVE';
 window.CMDGLAS_VERSTR=function(){
   var v=window.CMDGLAS_VERSION||'0.0', b=window.CMDGLAS_BUILD||0,
@@ -23925,7 +23925,7 @@ body.sc-home-mode #cg-onebar #cg-server-wrap{margin-left:12px !important}
       +'<li>Open your tablet folder on your PC.</li>'
       +'<li>Double-click <b>Restart SC Control Server.bat</b>.</li>'
       +'<li>Wait about 5 seconds, then reload this tablet (<b>Ctrl+Shift+R</b>).</li></ol>'
-      +'<div style="margin-top:10px">Don\'t have the server yet? <a href="'+GH+'" target="_blank" rel="noopener">Download it from GitHub</a>.</div>';
+      +'<div style="margin-top:10px">Downloads are closed while CmdGlas becomes S.C. Wingman (IN TESTING, scwingman.com).</div>';
     return '<h4>'+head+'</h4><div>'+lead+'</div>'+steps;
   }
   function paint(){
